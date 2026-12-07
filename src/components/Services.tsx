@@ -119,33 +119,27 @@ export function Services() {
             </p>
           </div>
 
-          <div className="mx-auto mt-8 grid max-w-3xl gap-4 sm:grid-cols-2">
-            {(
-              [
-                { label: "Antes", photo: repairBeforeAfter.before },
-                { label: "Depois", photo: repairBeforeAfter.after },
-              ] as const
-            ).map(({ label, photo }) => (
-              <figure
-                key={label}
-                className="overflow-hidden rounded-2xl border border-white/80 bg-white shadow-soft"
-              >
-                <div className="relative">
-                  <Image
-                    src={photo.src}
-                    alt={photo.alt}
-                    width={800}
-                    height={1067}
-                    className="aspect-[3/4] h-auto w-full object-cover"
-                    sizes="(max-width: 640px) 100vw, 480px"
-                  />
-                  <figcaption className="absolute left-3 top-3 rounded-full bg-ink/80 px-3 py-1 text-xs font-medium uppercase tracking-[0.14em] text-white">
-                    {label}
-                  </figcaption>
-                </div>
-              </figure>
+          <ul className="mx-auto mt-8 grid max-w-4xl gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {repairBeforeAfter.map((photo) => (
+              <li key={photo.src}>
+                <figure className="overflow-hidden rounded-2xl border border-white/80 bg-white shadow-soft">
+                  <div className="relative">
+                    <Image
+                      src={photo.src}
+                      alt={photo.alt}
+                      width={800}
+                      height={1067}
+                      className="aspect-[3/4] h-auto w-full object-cover"
+                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                    />
+                    <figcaption className="absolute left-3 top-3 rounded-full bg-ink/80 px-3 py-1 text-xs font-medium uppercase tracking-[0.14em] text-white">
+                      {photo.label}
+                    </figcaption>
+                  </div>
+                </figure>
+              </li>
             ))}
-          </div>
+          </ul>
 
           <div className="mt-8 flex justify-center">
             <ButtonLink

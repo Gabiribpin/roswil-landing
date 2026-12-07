@@ -62,16 +62,28 @@ export const dishTowelPhotos = [
   },
 ] as const;
 
-export const repairBeforeAfter = {
-  before: {
-    src: "/images/consertos/antes.jpg",
+export const repairBeforeAfter = [
+  {
+    label: "Antes",
+    src: "/images/consertos/antes-01.jpg",
+    alt: "Antes do conserto — peça de couro com detalhe do cós e alça",
+  },
+  {
+    label: "Antes",
+    src: "/images/consertos/antes-02.jpg",
     alt: "Antes do conserto — rasgo junto ao zíper na peça de couro",
   },
-  after: {
-    src: "/images/consertos/depois.jpg",
-    alt: "Depois do conserto — zíper e acabamento recuperados",
+  {
+    label: "Depois",
+    src: "/images/consertos/depois-01.jpg",
+    alt: "Depois do conserto — zíper e frente da peça recuperados",
   },
-} as const;
+  {
+    label: "Depois",
+    src: "/images/consertos/depois-02.jpg",
+    alt: "Depois do conserto — costura e acabamento nas costas",
+  },
+] as const;
 
 export const differentials = [
   {

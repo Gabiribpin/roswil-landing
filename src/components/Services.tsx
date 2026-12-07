@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { dishTowelPhotos, repairPhotos, services } from "@/lib/services";
+import { dishTowelPhotos, repairBeforeAfter, services } from "@/lib/services";
 import { whatsappLink } from "@/lib/site";
 import { ButtonLink } from "./ButtonLink";
 import { IconWhatsApp, serviceIcons } from "./icons";
@@ -9,72 +9,6 @@ const dishTowelMessage =
 
 const repairMessage =
   "Olá, Rosane! Vi os consertos no site e gostaria de saber mais / pedir orçamento.";
-
-type GalleryBlockProps = {
-  id: string;
-  eyebrow: string;
-  title: string;
-  description: string;
-  photos: readonly { src: string; alt: string }[];
-  ctaLabel: string;
-  ctaHref: string;
-  ctaAria: string;
-};
-
-function GalleryBlock({
-  id,
-  eyebrow,
-  title,
-  description,
-  photos,
-  ctaLabel,
-  ctaHref,
-  ctaAria,
-}: GalleryBlockProps) {
-  return (
-    <div
-      id={id}
-      className="mt-16 scroll-mt-28 rounded-[2rem] border border-blush/50 bg-beige/40 px-5 py-10 sm:px-8 sm:py-12"
-    >
-      <div className="mx-auto max-w-2xl text-center">
-        <p className="text-sm font-medium uppercase tracking-[0.2em] text-rose-gold">
-          {eyebrow}
-        </p>
-        <h3 className="mt-3 font-display text-2xl text-ink sm:text-3xl">
-          {title}
-        </h3>
-        <p className="mt-3 text-base leading-relaxed text-ink-soft">
-          {description}
-        </p>
-      </div>
-
-      <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {photos.map((photo) => (
-          <li
-            key={photo.src}
-            className="overflow-hidden rounded-2xl border border-white/80 bg-white shadow-soft"
-          >
-            <Image
-              src={photo.src}
-              alt={photo.alt}
-              width={800}
-              height={960}
-              className="aspect-[4/5] h-auto w-full object-cover"
-              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-            />
-          </li>
-        ))}
-      </ul>
-
-      <div className="mt-8 flex justify-center">
-        <ButtonLink href={ctaHref} external ariaLabel={ctaAria}>
-          <IconWhatsApp className="h-4 w-4" />
-          {ctaLabel}
-        </ButtonLink>
-      </div>
-    </div>
-  );
-}
 
 export function Services() {
   return (
@@ -121,27 +55,109 @@ export function Services() {
           })}
         </ul>
 
-        <GalleryBlock
+        <div
           id="panos-de-prato"
-          eyebrow="Destaque"
-          title="Panos de prato confeccionados"
-          description="Peças com barrados estampados e acabamento caprichado. Ideais para o dia a dia, presentes e encomendas. Peça pelo WhatsApp."
-          photos={dishTowelPhotos}
-          ctaLabel="Pedir panos de prato pelo WhatsApp"
-          ctaHref={whatsappLink(dishTowelMessage)}
-          ctaAria="Pedir panos de prato pelo WhatsApp"
-        />
+          className="mt-16 scroll-mt-28 rounded-[2rem] border border-blush/50 bg-beige/40 px-5 py-10 sm:px-8 sm:py-12"
+        >
+          <div className="mx-auto max-w-2xl text-center">
+            <p className="text-sm font-medium uppercase tracking-[0.2em] text-rose-gold">
+              Destaque
+            </p>
+            <h3 className="mt-3 font-display text-2xl text-ink sm:text-3xl">
+              Panos de prato confeccionados
+            </h3>
+            <p className="mt-3 text-base leading-relaxed text-ink-soft">
+              Peças com barrados estampados e acabamento caprichado. Ideais para
+              o dia a dia, presentes e encomendas. Peça pelo WhatsApp.
+            </p>
+          </div>
 
-        <GalleryBlock
+          <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {dishTowelPhotos.map((photo) => (
+              <li
+                key={photo.src}
+                className="overflow-hidden rounded-2xl border border-white/80 bg-white shadow-soft"
+              >
+                <Image
+                  src={photo.src}
+                  alt={photo.alt}
+                  width={800}
+                  height={960}
+                  className="aspect-[4/5] h-auto w-full object-cover"
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                />
+              </li>
+            ))}
+          </ul>
+
+          <div className="mt-8 flex justify-center">
+            <ButtonLink
+              href={whatsappLink(dishTowelMessage)}
+              external
+              ariaLabel="Pedir panos de prato pelo WhatsApp"
+            >
+              <IconWhatsApp className="h-4 w-4" />
+              Pedir panos de prato pelo WhatsApp
+            </ButtonLink>
+          </div>
+        </div>
+
+        <div
           id="consertos"
-          eyebrow="Trabalhos realizados"
-          title="Consertos de roupas"
-          description="Exemplos de consertos feitos com atenção aos detalhes — costura, zíper e acabamento. Peça orçamento pelo WhatsApp."
-          photos={repairPhotos}
-          ctaLabel="Pedir conserto pelo WhatsApp"
-          ctaHref={whatsappLink(repairMessage)}
-          ctaAria="Pedir conserto pelo WhatsApp"
-        />
+          className="mt-16 scroll-mt-28 rounded-[2rem] border border-blush/50 bg-beige/40 px-5 py-10 sm:px-8 sm:py-12"
+        >
+          <div className="mx-auto max-w-2xl text-center">
+            <p className="text-sm font-medium uppercase tracking-[0.2em] text-rose-gold">
+              Antes e depois
+            </p>
+            <h3 className="mt-3 font-display text-2xl text-ink sm:text-3xl">
+              Consertos de roupas
+            </h3>
+            <p className="mt-3 text-base leading-relaxed text-ink-soft">
+              Peça recuperada com capricho — do rasgo no zíper ao acabamento
+              final. Peça orçamento pelo WhatsApp.
+            </p>
+          </div>
+
+          <div className="mx-auto mt-8 grid max-w-3xl gap-4 sm:grid-cols-2">
+            {(
+              [
+                { label: "Antes", photo: repairBeforeAfter.before },
+                { label: "Depois", photo: repairBeforeAfter.after },
+              ] as const
+            ).map(({ label, photo }) => (
+              <figure
+                key={label}
+                className="overflow-hidden rounded-2xl border border-white/80 bg-white shadow-soft"
+              >
+                <div className="relative">
+                  <Image
+                    src={photo.src}
+                    alt={photo.alt}
+                    width={800}
+                    height={1067}
+                    className="aspect-[3/4] h-auto w-full object-cover"
+                    sizes="(max-width: 640px) 100vw, 480px"
+                  />
+                  <figcaption className="absolute left-3 top-3 rounded-full bg-ink/80 px-3 py-1 text-xs font-medium uppercase tracking-[0.14em] text-white">
+                    {label}
+                  </figcaption>
+                </div>
+              </figure>
+            ))}
+          </div>
+
+          <div className="mt-8 flex justify-center">
+            <ButtonLink
+              href={whatsappLink(repairMessage)}
+              external
+              ariaLabel="Pedir conserto pelo WhatsApp"
+            >
+              <IconWhatsApp className="h-4 w-4" />
+              Pedir conserto pelo WhatsApp
+            </ButtonLink>
+          </div>
+        </div>
       </div>
     </section>
   );

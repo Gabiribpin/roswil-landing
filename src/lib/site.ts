@@ -17,8 +17,11 @@ export const siteConfig = {
   /** Exibido no rodapé e em textos de contato */
   whatsappDisplay: "(19) 3468-6644",
 
+  /** E-mail oficial de contato */
+  email: "atelierwcosturas@gmail.com",
+
   /**
-   * Cidade e região de atendimento — provisório até confirmação.
+   * Cidade e região de atendimento.
    */
   location: "Americana — SP",
 

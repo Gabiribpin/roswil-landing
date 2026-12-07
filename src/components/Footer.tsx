@@ -37,6 +37,15 @@ export function Footer() {
               {siteConfig.whatsappDisplay}
             </a>
           </p>
+          <p>
+            <span className="font-medium text-ink">E-mail:</span>{" "}
+            <a
+              href={`mailto:${siteConfig.email}`}
+              className="transition hover:text-rose-gold"
+            >
+              {siteConfig.email}
+            </a>
+          </p>
           {siteConfig.instagramUrl ? (
             <p>
               <span className="font-medium text-ink">Instagram:</span>{" "}

@@ -59,6 +59,15 @@ export function Contact() {
                 {siteConfig.whatsappDisplay}
               </p>
               <p>
+                <span className="font-medium text-ink">E-mail:</span>{" "}
+                <a
+                  href={`mailto:${siteConfig.email}`}
+                  className="transition hover:text-rose-gold"
+                >
+                  {siteConfig.email}
+                </a>
+              </p>
+              <p>
                 <span className="font-medium text-ink">Atendimento:</span>{" "}
                 {siteConfig.location}
               </p>

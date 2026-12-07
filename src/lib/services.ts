@@ -7,25 +7,11 @@ export type ServiceItem = {
 
 export const services: ServiceItem[] = [
   {
-    id: "panos-de-prato",
-    title: "Panos de prato confeccionados",
-    description:
-      "Panos de prato artesanais com barrados estampados e acabamento caprichado — ideais para presente, casa ou encomenda.",
-    icon: "cloth",
-  },
-  {
     id: "overloque",
     title: "Acabamentos em overloque",
     description:
       "Acabamentos limpos e resistentes em overloque para valorizar o resultado final de cada peça.",
     icon: "overlock",
-  },
-  {
-    id: "barras-ajustes",
-    title: "Barras e ajustes",
-    description:
-      "Barras, ajustes de comprimento e pequenos refinamentos para deixar a peça no tamanho certo.",
-    icon: "hem",
   },
   {
     id: "consertos",
@@ -42,25 +28,6 @@ export const services: ServiceItem[] = [
     icon: "partners",
   },
 ];
-
-export const dishTowelPhotos = [
-  {
-    src: "/images/panos-de-prato/01-frutas.jpg",
-    alt: "Panos de prato com barrados de frutas empilhados",
-  },
-  {
-    src: "/images/panos-de-prato/02-frutas-grade.jpg",
-    alt: "Coleção de panos de prato com estampas de frutas",
-  },
-  {
-    src: "/images/panos-de-prato/04-aberto.jpg",
-    alt: "Pano de prato aberto com barrado de frutas e detalhes dobrados",
-  },
-  {
-    src: "/images/panos-de-prato/05-cafe-pimenta.jpg",
-    alt: "Panos de prato com temas de café e pimentas",
-  },
-] as const;
 
 export const differentials = [
   {
@@ -90,9 +57,7 @@ export const differentials = [
 ];
 
 export const serviceTypeOptions = [
-  "Panos de prato confeccionados",
   "Acabamentos em overloque",
-  "Barras e ajustes",
   "Consertos de roupas",
   "Parceria / facção",
   "Outro",

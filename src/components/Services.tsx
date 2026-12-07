@@ -20,8 +20,8 @@ export function Services() {
             Soluções de costura para o seu dia a dia e para a sua produção
           </h2>
           <p className="mt-4 text-base leading-relaxed text-ink-soft">
-            Atendimento para confecções, pequenas marcas, lojas, costureiras e
-            quem precisa de consertos ou acabamentos com capricho.
+            Atendimento para confecções, pequenas marcas, lojas e costureiras
+            que precisam de acabamentos ou apoio em costura com capricho.
           </p>
         </div>
 

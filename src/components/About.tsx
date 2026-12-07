@@ -38,8 +38,8 @@ export function About() {
           <p className="mt-5 text-base leading-relaxed text-ink-soft sm:text-lg">
             Rosane está iniciando sua oficina de costura com o propósito de
             oferecer um trabalho cuidadoso, responsável e de qualidade. Com
-            máquina reta e overloque, atende diferentes necessidades, desde
-            consertos até acabamentos e apoio a parcerias.
+            máquina reta e overloque, atende acabamentos e apoio a parcerias
+            com compromisso em cada peça.
           </p>
           <p className="mt-4 text-base leading-relaxed text-ink-soft">
             O foco é simples e claro: capricho, comunicação próxima e

@@ -14,13 +14,6 @@ export const services: ServiceItem[] = [
     icon: "overlock",
   },
   {
-    id: "consertos",
-    title: "Consertos de roupas",
-    description:
-      "Consertos feitos com capricho para recuperar e prolongar o uso das suas peças.",
-    icon: "repair",
-  },
-  {
     id: "parceria",
     title: "Parceria com confecções e pequenas marcas",
     description:
@@ -58,7 +51,6 @@ export const differentials = [
 
 export const serviceTypeOptions = [
   "Acabamentos em overloque",
-  "Consertos de roupas",
   "Parceria / facção",
   "Outro",
 ];

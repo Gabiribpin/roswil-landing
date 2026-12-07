@@ -62,6 +62,21 @@ export const dishTowelPhotos = [
   },
 ] as const;
 
+export const repairPhotos = [
+  {
+    src: "/images/consertos/01-ziper.jpg",
+    alt: "Conserto em calça de couro — detalhe do zíper e cós",
+  },
+  {
+    src: "/images/consertos/02-costura.jpg",
+    alt: "Conserto em calça de couro — costura e acabamento nas costas",
+  },
+  {
+    src: "/images/consertos/03-detalhe.jpg",
+    alt: "Detalhe do acabamento em peça de couro após o conserto",
+  },
+] as const;
+
 export const differentials = [
   {
     title: "Cuidado em cada peça",

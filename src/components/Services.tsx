@@ -1,11 +1,19 @@
 import Image from "next/image";
-import { dishTowelPhotos, repairBeforeAfter, services } from "@/lib/services";
+import {
+  bagPhotos,
+  dishTowelPhotos,
+  repairPairs,
+  services,
+} from "@/lib/services";
 import { whatsappLink } from "@/lib/site";
 import { ButtonLink } from "./ButtonLink";
 import { IconWhatsApp, serviceIcons } from "./icons";
 
 const dishTowelMessage =
   "Olá, Rosane! Vi os panos de prato confeccionados no site e gostaria de saber mais / pedir orçamento.";
+
+const bagMessage =
+  "Olá, Rosane! Vi as bolsas confeccionadas no site e gostaria de saber mais / pedir orçamento.";
 
 const repairMessage =
   "Olá, Rosane! Vi os consertos no site e gostaria de saber mais / pedir orçamento.";
@@ -103,6 +111,53 @@ export function Services() {
         </div>
 
         <div
+          id="bolsas"
+          className="mt-16 scroll-mt-28 rounded-[2rem] border border-blush/50 bg-beige/40 px-5 py-10 sm:px-8 sm:py-12"
+        >
+          <div className="mx-auto max-w-2xl text-center">
+            <p className="text-sm font-medium uppercase tracking-[0.2em] text-rose-gold">
+              Confeccionado
+            </p>
+            <h3 className="mt-3 font-display text-2xl text-ink sm:text-3xl">
+              Bolsas artesanais
+            </h3>
+            <p className="mt-3 text-base leading-relaxed text-ink-soft">
+              Bolsas feitas sob encomenda, com estampas e acabamento caprichado.
+              Peça pelo WhatsApp.
+            </p>
+          </div>
+
+          <ul className="mx-auto mt-8 grid max-w-xl gap-4">
+            {bagPhotos.map((photo) => (
+              <li
+                key={photo.src}
+                className="overflow-hidden rounded-2xl border border-white/80 bg-white shadow-soft"
+              >
+                <Image
+                  src={photo.src}
+                  alt={photo.alt}
+                  width={1200}
+                  height={900}
+                  className="aspect-[4/3] h-auto w-full object-cover"
+                  sizes="(max-width: 640px) 100vw, 560px"
+                />
+              </li>
+            ))}
+          </ul>
+
+          <div className="mt-8 flex justify-center">
+            <ButtonLink
+              href={whatsappLink(bagMessage)}
+              external
+              ariaLabel="Pedir bolsa pelo WhatsApp"
+            >
+              <IconWhatsApp className="h-4 w-4" />
+              Pedir bolsa pelo WhatsApp
+            </ButtonLink>
+          </div>
+        </div>
+
+        <div
           id="consertos"
           className="mt-16 scroll-mt-28 rounded-[2rem] border border-blush/50 bg-beige/40 px-5 py-10 sm:px-8 sm:py-12"
         >
@@ -114,32 +169,47 @@ export function Services() {
               Consertos de roupas
             </h3>
             <p className="mt-3 text-base leading-relaxed text-ink-soft">
-              Peça recuperada com capricho — do rasgo no zíper ao acabamento
-              final. Peça orçamento pelo WhatsApp.
+              Peças recuperadas com capricho — zíper, cintura e acabamento.
+              Peça orçamento pelo WhatsApp.
             </p>
           </div>
 
-          <ul className="mx-auto mt-8 grid max-w-4xl gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {repairBeforeAfter.map((photo) => (
-              <li key={photo.src}>
-                <figure className="overflow-hidden rounded-2xl border border-white/80 bg-white shadow-soft">
-                  <div className="relative">
-                    <Image
-                      src={photo.src}
-                      alt={photo.alt}
-                      width={800}
-                      height={1067}
-                      className="aspect-[3/4] h-auto w-full object-cover"
-                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
-                    />
-                    <figcaption className="absolute left-3 top-3 rounded-full bg-ink/80 px-3 py-1 text-xs font-medium uppercase tracking-[0.14em] text-white">
-                      {photo.label}
-                    </figcaption>
-                  </div>
-                </figure>
-              </li>
+          <div className="mt-10 space-y-10">
+            {repairPairs.map((pair) => (
+              <div key={pair.title}>
+                <h4 className="mb-4 text-center font-display text-lg text-ink">
+                  {pair.title}
+                </h4>
+                <ul
+                  className={`mx-auto grid gap-4 ${
+                    pair.photos.length > 2
+                      ? "max-w-4xl sm:grid-cols-2 lg:grid-cols-4"
+                      : "max-w-2xl sm:grid-cols-2"
+                  }`}
+                >
+                  {pair.photos.map((photo) => (
+                    <li key={photo.src}>
+                      <figure className="overflow-hidden rounded-2xl border border-white/80 bg-white shadow-soft">
+                        <div className="relative">
+                          <Image
+                            src={photo.src}
+                            alt={photo.alt}
+                            width={800}
+                            height={1067}
+                            className="aspect-[3/4] h-auto w-full object-cover"
+                            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                          />
+                          <figcaption className="absolute left-3 top-3 rounded-full bg-ink/80 px-3 py-1 text-xs font-medium uppercase tracking-[0.14em] text-white">
+                            {photo.label}
+                          </figcaption>
+                        </div>
+                      </figure>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             ))}
-          </ul>
+          </div>
 
           <div className="mt-8 flex justify-center">
             <ButtonLink

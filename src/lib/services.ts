@@ -14,6 +14,13 @@ export const services: ServiceItem[] = [
     icon: "cloth",
   },
   {
+    id: "bolsas",
+    title: "Bolsas confeccionadas",
+    description:
+      "Bolsas artesanais feitas sob encomenda, com acabamento caprichado e estampas exclusivas.",
+    icon: "order",
+  },
+  {
     id: "overloque",
     title: "Acabamentos em overloque",
     description:
@@ -62,28 +69,80 @@ export const dishTowelPhotos = [
   },
 ] as const;
 
-export const repairBeforeAfter = [
+export const bagPhotos = [
   {
-    label: "Antes",
-    src: "/images/consertos/antes-01.jpg",
-    alt: "Antes do conserto — peça de couro com detalhe do cós e alça",
-  },
-  {
-    label: "Antes",
-    src: "/images/consertos/antes-02.jpg",
-    alt: "Antes do conserto — rasgo junto ao zíper na peça de couro",
-  },
-  {
-    label: "Depois",
-    src: "/images/consertos/depois-01.jpg",
-    alt: "Depois do conserto — zíper e frente da peça recuperados",
-  },
-  {
-    label: "Depois",
-    src: "/images/consertos/depois-02.jpg",
-    alt: "Depois do conserto — costura e acabamento nas costas",
+    src: "/images/bolsas/01-florais.jpg",
+    alt: "Bolsas de tecido confeccionadas com estampas florais rosa e verde-água",
   },
 ] as const;
+
+export const repairPairs = [
+  {
+    title: "Peça de couro — zíper e acabamento",
+    photos: [
+      {
+        label: "Antes",
+        src: "/images/consertos/antes-01.jpg",
+        alt: "Antes do conserto — peça de couro com detalhe do cós",
+      },
+      {
+        label: "Antes",
+        src: "/images/consertos/antes-02.jpg",
+        alt: "Antes do conserto — rasgo junto ao zíper",
+      },
+      {
+        label: "Depois",
+        src: "/images/consertos/depois-01.jpg",
+        alt: "Depois do conserto — zíper e frente recuperados",
+      },
+      {
+        label: "Depois",
+        src: "/images/consertos/depois-02.jpg",
+        alt: "Depois do conserto — costura nas costas",
+      },
+    ],
+  },
+  {
+    title: "Jeans — troca/conserto de zíper",
+    photos: [
+      {
+        label: "Antes",
+        src: "/images/consertos/peca02-antes.jpg",
+        alt: "Antes — zíper do jeans com tecido solto e desfiado",
+      },
+      {
+        label: "Depois",
+        src: "/images/consertos/peca02-depois.jpg",
+        alt: "Depois — zíper do jeans recuperado",
+      },
+    ],
+  },
+  {
+    title: "Jeans — ajuste de cintura",
+    photos: [
+      {
+        label: "Antes",
+        src: "/images/consertos/peca03-antes.jpg",
+        alt: "Antes — jeans com cós removido para ajuste",
+      },
+      {
+        label: "Depois",
+        src: "/images/consertos/peca03-depois.jpg",
+        alt: "Depois — jeans com cintura ajustada e reforçada",
+      },
+    ],
+  },
+] as const;
+
+export const serviceTypeOptions = [
+  "Panos de prato confeccionados",
+  "Bolsas confeccionadas",
+  "Acabamentos em overloque",
+  "Barras e ajustes",
+  "Consertos de roupas",
+  "Parceria / facção",
+  "Outro",
+];
 
 export const differentials = [
   {
@@ -110,13 +169,4 @@ export const differentials = [
     title: "Serviços personalizados",
     description: "Soluções alinhadas à necessidade de cada cliente ou parceria.",
   },
-];
-
-export const serviceTypeOptions = [
-  "Panos de prato confeccionados",
-  "Acabamentos em overloque",
-  "Barras e ajustes",
-  "Consertos de roupas",
-  "Parceria / facção",
-  "Outro",
 ];

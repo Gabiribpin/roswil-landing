@@ -17,7 +17,7 @@ export const services: ServiceItem[] = [
     id: "bolsas",
     title: "Bolsas confeccionadas",
     description:
-      "Bolsas artesanais feitas sob encomenda, com acabamento caprichado e estampas exclusivas.",
+      "Bolsas artesanais que ela confecciona — peças prontas, com acabamento caprichado e estampas exclusivas.",
     icon: "order",
   },
   {

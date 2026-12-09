@@ -13,7 +13,7 @@ const dishTowelMessage =
   "Olá, Rosane! Vi os panos de prato confeccionados no site e gostaria de saber mais / pedir orçamento.";
 
 const bagMessage =
-  "Olá, Rosane! Vi as bolsas confeccionadas no site e gostaria de saber mais / pedir orçamento.";
+  "Olá, Rosane! Vi as bolsas confeccionadas no site e gostaria de saber se tem disponível / pedir orçamento.";
 
 const repairMessage =
   "Olá, Rosane! Vi os consertos no site e gostaria de saber mais / pedir orçamento.";
@@ -122,8 +122,8 @@ export function Services() {
               Bolsas artesanais
             </h3>
             <p className="mt-3 text-base leading-relaxed text-ink-soft">
-              Bolsas feitas sob encomenda, com estampas e acabamento caprichado.
-              Peça pelo WhatsApp.
+              Peças que ela confecciona e deixa prontas — estampas e acabamento
+              caprichado. Consulte disponibilidade pelo WhatsApp.
             </p>
           </div>
 
@@ -149,10 +149,10 @@ export function Services() {
             <ButtonLink
               href={whatsappLink(bagMessage)}
               external
-              ariaLabel="Pedir bolsa pelo WhatsApp"
+              ariaLabel="Consultar bolsas pelo WhatsApp"
             >
               <IconWhatsApp className="h-4 w-4" />
-              Pedir bolsa pelo WhatsApp
+              Consultar disponibilidade no WhatsApp
             </ButtonLink>
           </div>
         </div>

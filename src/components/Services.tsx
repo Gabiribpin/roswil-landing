@@ -122,7 +122,7 @@ export function Services() {
               Bolsas artesanais
             </h3>
             <p className="mt-3 text-base leading-relaxed text-ink-soft">
-              Peças que ela confecciona e deixa prontas — estampas e acabamento
+              Peças confeccionadas no ateliê, com estampas e acabamento
               caprichado. Consulte disponibilidade pelo WhatsApp.
             </p>
           </div>

@@ -32,8 +32,8 @@ export function Partnership() {
             </h2>
             <p className="mt-5 text-base leading-relaxed text-white/85 sm:text-lg">
               Costura de peças já cortadas, com máquina reta e overloque.
-              Retirada e entrega 1x por semana, lote mínimo combinado e
-              possibilidade de lote piloto antes da rotina.
+              Retiradas e entregas semanais mediante acordo, lote mínimo
+              combinado e possibilidade de lote piloto antes da rotina.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               <ButtonLink

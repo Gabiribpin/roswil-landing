@@ -1,11 +1,11 @@
 export type ShopProduct = {
   id: string;
   name: string;
-  category: "bolsas" | "panos" | "ecobags";
+  category: "bolsas" | "panos";
   description: string;
   measures: string;
   priceLabel: string;
-  availability: "disponivel" | "sob-consulta" | "em-breve";
+  availability: "disponivel" | "sob-consulta";
   image: string;
   imageAlt: string;
 };
@@ -72,24 +72,11 @@ export const shopProducts: ShopProduct[] = [
     image: "/images/panos-de-prato/05-cafe-pimenta.jpg",
     imageAlt: "Panos de prato com temas de café e pimentas",
   },
-  {
-    id: "ecobags",
-    name: "Ecobags",
-    category: "ecobags",
-    description:
-      "Ecobags confeccionadas no ateliê. Em breve com fotos e modelos no catálogo.",
-    measures: "A definir",
-    priceLabel: "Em breve",
-    availability: "em-breve",
-    image: "/images/panos-de-prato/04-aberto.jpg",
-    imageAlt: "Peça confeccionada no ateliê — ecobags em breve",
-  },
 ];
 
 export const availabilityLabel: Record<ShopProduct["availability"], string> = {
   disponivel: "Disponível",
   "sob-consulta": "Sob consulta",
-  "em-breve": "Em breve",
 };
 
 export function shopWhatsAppMessage(product: ShopProduct): string {

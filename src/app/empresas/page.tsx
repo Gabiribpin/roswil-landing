@@ -8,7 +8,7 @@ import { siteConfig, whatsappLink } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Facção de costura para empresas",
   description:
-    "Terceirização de costura em lotes para confecções e pequenas marcas em Americana/SP. Máquina reta e overloque, retirada e entrega semanal.",
+    "Terceirização de costura em lotes para confecções e pequenas marcas em Americana/SP. Máquina reta e overloque, retiradas e entregas semanais.",
   alternates: { canonical: "/empresas" },
 };
 
@@ -34,18 +34,27 @@ const highlights = [
   {
     title: "Pequenos lotes",
     description:
-      "Produção em lotes com volume mínimo combinado — ideal para demandas recorrentes sem plantão diário.",
+      "Produção em lotes com volume mínimo combinado — ideal para demandas recorrentes com produção programada conforme a demanda.",
   },
   {
     title: "Ciclo semanal",
     description:
-      "Retirada e entrega 1x por semana (sexta): devolvemos o lote pronto e já levamos o próximo.",
+      "Retiradas e entregas semanais mediante acordo: devolvemos o lote pronto e já levamos o próximo.",
   },
   {
     title: "Lote piloto",
     description:
       "Começamos com amostra ou lote-teste para validar tempo, qualidade e encaixe antes da rotina.",
   },
+];
+
+const segments = [
+  "Confecções de roupas",
+  "Fabricantes de bolsas e ecobags",
+  "Fabricantes de capas e acessórios",
+  "Empresas de brindes têxteis",
+  "Fabricantes de artigos para casa",
+  "Pequenas marcas independentes",
 ];
 
 const steps = [
@@ -78,8 +87,8 @@ export default function EmpresasPage() {
             </h1>
             <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink-soft sm:text-lg">
               O RW Ateliê apoia confecções e pequenas marcas com costura
-              cuidadosa, em lotes, com comunicação clara e ciclo semanal de
-              retirada e entrega.
+              cuidadosa, em lotes, com comunicação clara e retiradas e entregas
+              semanais mediante acordo.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <ButtonLink
@@ -90,14 +99,14 @@ export default function EmpresasPage() {
                 <IconWhatsApp className="h-4 w-4" />
                 Pedir orçamento pelo WhatsApp
               </ButtonLink>
-              <ButtonLink href="/loja" variant="secondary">
-                Ver peças da loja
+              <ButtonLink href="/#consertos" variant="secondary">
+                Conheça nosso portfólio
               </ButtonLink>
             </div>
           </div>
         </section>
 
-        <section className="pb-16 md:pb-24" aria-labelledby="oferecemos-title">
+        <section className="pb-16 md:pb-20" aria-labelledby="oferecemos-title">
           <div className="mx-auto max-w-6xl px-5 md:px-8">
             <h2
               id="oferecemos-title"
@@ -122,6 +131,34 @@ export default function EmpresasPage() {
         </section>
 
         <section
+          className="pb-16 md:pb-20"
+          aria-labelledby="segmentos-title"
+        >
+          <div className="mx-auto max-w-6xl px-5 md:px-8">
+            <h2
+              id="segmentos-title"
+              className="font-display text-3xl text-ink sm:text-4xl"
+            >
+              Segmentos que atendemos
+            </h2>
+            <p className="mt-4 max-w-2xl text-base leading-relaxed text-ink-soft">
+              Atendemos diferentes tipos de produção. A viabilidade de cada
+              serviço é avaliada caso a caso, conforme a peça e o volume.
+            </p>
+            <ul className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              {segments.map((segment) => (
+                <li
+                  key={segment}
+                  className="rounded-2xl border border-blush/50 bg-beige/40 px-5 py-4 text-sm font-medium text-ink"
+                >
+                  {segment}
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
+        <section
           className="border-y border-blush/40 bg-beige/40 py-16 md:py-20"
           aria-labelledby="modelo-title"
         >
@@ -134,8 +171,8 @@ export default function EmpresasPage() {
                 Modelo de trabalho
               </h2>
               <p className="mt-4 text-base leading-relaxed text-ink-soft">
-                Pensado para horas produtivas com previsibilidade — sem plantão
-                diário. O foco é qualidade, prazo combinado e parceria de longo
+                Produção organizada com previsibilidade e compromisso com os
+                prazos. O foco é qualidade, acordo claro e parceria de longo
                 prazo.
               </p>
               <ul className="mt-6 space-y-3 text-sm leading-relaxed text-ink-soft">

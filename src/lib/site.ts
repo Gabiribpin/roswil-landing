@@ -37,12 +37,12 @@ export const siteConfig = {
     "Olá, Rosane! Conheci seu trabalho pelo site e gostaria de solicitar informações sobre um serviço de costura.",
 
   partnershipWhatsAppMessage:
-    "Olá, Rosane! Conheci seu trabalho pelo site e gostaria de conversar sobre uma parceria de costura.",
+    "Olá, Rosane! Vi a página do RW Ateliê e gostaria de conversar sobre facção / produção terceirizada em lotes.",
 
   seo: {
-    title: "RW Ateliê — Costura com cuidado, qualidade e compromisso",
+    title: "RW Ateliê — Costura, criatividade e compromisso",
     description:
-      "Serviços de costura com máquina reta e overloque para confecções, pequenas marcas, lojas e ajustes. Solicite orçamento pelo WhatsApp.",
+      "Facção de costura para empresas, consertos e peças autorais em Americana/SP. Orçamento pelo WhatsApp.",
     url: "https://rwatelie.com",
   },
 };

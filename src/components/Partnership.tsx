@@ -22,29 +22,37 @@ export function Partnership() {
 
           <div className="relative max-w-2xl">
             <p className="text-sm font-medium uppercase tracking-[0.2em] text-blush">
-              Parcerias
+              Facção para empresas
             </p>
             <h2
               id="parcerias-title"
               className="mt-3 font-display text-3xl leading-tight sm:text-4xl"
             >
-              Precisa de apoio na sua produção?
+              Produção terceirizada em lotes semanais
             </h2>
             <p className="mt-5 text-base leading-relaxed text-white/85 sm:text-lg">
-              Oferecemos apoio em costura e acabamentos para pequenas
-              produções. Uma parceria baseada em cuidado, responsabilidade e
-              compromisso com cada trabalho.
+              Costura de peças já cortadas, com máquina reta e overloque.
+              Retirada e entrega 1x por semana, lote mínimo combinado e
+              possibilidade de lote piloto antes da rotina.
             </p>
-            <div className="mt-8">
+            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+              <ButtonLink
+                href="/empresas"
+                variant="secondary"
+                className="border-transparent bg-white text-ink shadow-soft hover:bg-cream hover:text-ink"
+                ariaLabel="Ver página completa para empresas"
+              >
+                <span className="text-ink">Ver página para empresas</span>
+              </ButtonLink>
               <ButtonLink
                 href={whatsappLink(siteConfig.partnershipWhatsAppMessage)}
                 external
                 variant="secondary"
-                className="border-transparent bg-white text-ink shadow-soft hover:bg-cream hover:text-ink"
+                className="border-white/30 bg-transparent text-white hover:bg-white/10"
                 ariaLabel="Conversar sobre uma parceria pelo WhatsApp"
               >
-                <IconWhatsApp className="h-4 w-4 shrink-0 text-rose-gold" />
-                <span className="text-ink">Conversar sobre uma parceria</span>
+                <IconWhatsApp className="h-4 w-4 shrink-0" />
+                <span>Conversar no WhatsApp</span>
               </ButtonLink>
             </div>
           </div>

@@ -1,4 +1,5 @@
 import { About } from "@/components/About";
+import { CommercialPaths } from "@/components/CommercialPaths";
 import { Contact } from "@/components/Contact";
 import { Differentials } from "@/components/Differentials";
 import { Footer } from "@/components/Footer";
@@ -19,6 +20,7 @@ export default function Home() {
       <Header />
       <main id="conteudo-principal">
         <Hero />
+        <CommercialPaths />
         <Services />
         <Partnership />
         <About />

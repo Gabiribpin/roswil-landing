@@ -28,12 +28,12 @@ export function Hero() {
             id="hero-title"
             className="font-display text-4xl leading-[1.12] text-ink sm:text-5xl lg:text-[3.4rem]"
           >
-            Costura feita com cuidado, qualidade e compromisso
+            Costura, criatividade e compromisso
           </h1>
           <p className="mt-6 max-w-xl text-base leading-relaxed text-ink-soft sm:text-lg">
-            Serviços de costura com máquina reta e overloque para confecções,
-            pequenas marcas, costureiras e clientes que procuram um trabalho
-            cuidadoso e bem-feito.
+            Soluções em costura para você e para a sua empresa — facção em
+            lotes, consertos e peças confeccionadas no ateliê, em{" "}
+            {siteConfig.location}.
           </p>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
@@ -45,8 +45,11 @@ export function Hero() {
               <IconWhatsApp className="h-4 w-4" />
               Solicitar orçamento pelo WhatsApp
             </ButtonLink>
-            <ButtonLink href="#servicos" variant="secondary">
-              Conhecer os serviços
+            <ButtonLink href="/empresas" variant="secondary">
+              Sou empresa
+            </ButtonLink>
+            <ButtonLink href="/loja" variant="secondary">
+              Ver loja
             </ButtonLink>
           </div>
         </div>
@@ -60,7 +63,7 @@ export function Hero() {
             <div className="relative overflow-hidden rounded-[1.75rem] border border-white/70 bg-white/40 shadow-lift">
               <Image
                 src="/images/rosane.png"
-                alt="Ambiente de costura — substitua pela foto da Rosane em public/images/rosane.png"
+                alt="Rosane no ateliê de costura RW Ateliê, em Americana — SP"
                 width={900}
                 height={1125}
                 className="aspect-[4/5] h-auto w-full object-cover object-[center_42%]"

@@ -123,7 +123,7 @@ export function Services() {
             </h3>
             <p className="mt-3 text-base leading-relaxed text-ink-soft">
               Peças confeccionadas no ateliê, com estampas e acabamento
-              caprichado. Consulte disponibilidade pelo WhatsApp.
+              caprichado. Veja o catálogo na loja ou consulte pelo WhatsApp.
             </p>
           </div>
 
@@ -145,14 +145,18 @@ export function Services() {
             ))}
           </ul>
 
-          <div className="mt-8 flex justify-center">
+          <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
+            <ButtonLink href="/loja" ariaLabel="Abrir loja do ateliê">
+              Ver loja
+            </ButtonLink>
             <ButtonLink
               href={whatsappLink(bagMessage)}
               external
+              variant="secondary"
               ariaLabel="Consultar bolsas pelo WhatsApp"
             >
               <IconWhatsApp className="h-4 w-4" />
-              Consultar disponibilidade no WhatsApp
+              Consultar no WhatsApp
             </ButtonLink>
           </div>
         </div>

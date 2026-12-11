@@ -16,7 +16,7 @@ export function About() {
           <div className="relative overflow-hidden rounded-[1.75rem] border border-white/80 shadow-lift">
             <Image
               src="/images/rosane.png"
-              alt="Ambiente de costura — substitua pela foto da Rosane em public/images/rosane.png"
+              alt="Rosane no ambiente de trabalho do RW Ateliê"
               width={860}
               height={1075}
               className="aspect-[4/5] h-auto w-full object-cover object-[center_42%]"
@@ -36,16 +36,14 @@ export function About() {
             Costura com dedicação em cada detalhe
           </h2>
           <p className="mt-5 text-base leading-relaxed text-ink-soft sm:text-lg">
-            Rosane está iniciando sua oficina de costura com o propósito de
-            oferecer um trabalho cuidadoso, responsável e de qualidade. Com
-            máquina reta e overloque, atende diferentes necessidades, desde
-            pequenos ajustes e consertos até panos de prato e apoio a
-            parcerias.
+            Rosane conduz o RW Ateliê com o propósito de oferecer costura
+            cuidadosa, responsável e de qualidade. Com máquina reta e overloque,
+            atende consertos e ajustes, peças autorais e facção para confecções
+            e pequenas marcas.
           </p>
           <p className="mt-4 text-base leading-relaxed text-ink-soft">
-            O foco é simples e claro: capricho, comunicação próxima e
-            compromisso com cada pedido — seja para uso pessoal, loja, confecção
-            ou parceria de produção.
+            O foco é claro: capricho, comunicação próxima e compromisso com cada
+            pedido — para uso pessoal, loja ou produção terceirizada em lotes.
           </p>
         </div>
       </div>

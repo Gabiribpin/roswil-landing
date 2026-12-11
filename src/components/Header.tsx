@@ -8,10 +8,12 @@ import { IconClose, IconMenu, IconWhatsApp } from "./icons";
 import { siteConfig, whatsappLink } from "@/lib/site";
 
 const navItems = [
-  { href: "#inicio", label: "Início" },
-  { href: "#servicos", label: "Serviços" },
-  { href: "#sobre", label: "Sobre" },
-  { href: "#contato", label: "Contato" },
+  { href: "/#inicio", label: "Início" },
+  { href: "/empresas", label: "Empresas" },
+  { href: "/loja", label: "Loja" },
+  { href: "/#servicos", label: "Serviços" },
+  { href: "/#sobre", label: "Sobre" },
+  { href: "/#contato", label: "Contato" },
 ];
 
 export function Header() {
@@ -42,7 +44,7 @@ export function Header() {
     >
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-3 md:px-8 md:py-3.5">
         <Link
-          href="#inicio"
+          href="/"
           className="group flex min-w-0 items-center gap-3 rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rose-gold sm:gap-4"
           aria-label={`${siteConfig.brandName} — início`}
         >
@@ -57,17 +59,17 @@ export function Header() {
         </Link>
 
         <nav
-          className="hidden items-center gap-8 lg:flex"
+          className="hidden items-center gap-6 xl:flex"
           aria-label="Navegação principal"
         >
           {navItems.map((item) => (
-            <a
+            <Link
               key={item.href}
               href={item.href}
               className="text-sm font-medium text-ink-soft transition hover:text-rose-gold"
             >
               {item.label}
-            </a>
+            </Link>
           ))}
         </nav>
 
@@ -110,14 +112,14 @@ export function Header() {
           aria-label="Menu mobile"
         >
           {navItems.map((item) => (
-            <a
+            <Link
               key={item.href}
               href={item.href}
               className="rounded-xl px-3 py-3 text-base font-medium text-ink hover:bg-blush/40"
               onClick={() => setOpen(false)}
             >
               {item.label}
-            </a>
+            </Link>
           ))}
           <ButtonLink
             href={whatsappLink()}

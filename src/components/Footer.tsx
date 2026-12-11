@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { BrandLogo } from "./BrandLogo";
 import { IconWhatsApp } from "./icons";
 import { siteConfig, whatsappLink } from "@/lib/site";
@@ -19,14 +20,28 @@ export function Footer() {
             </div>
           </div>
           <p className="mt-4 max-w-md text-sm leading-relaxed text-ink-soft">
-            Costura com cuidado, qualidade e compromisso para confecções,
-            marcas, lojas e clientes particulares.
+            Costura para você e para a sua empresa: facção, consertos e peças
+            autorais em {siteConfig.location}.
           </p>
+          <div className="mt-4 flex flex-wrap gap-x-4 gap-y-2 text-sm">
+            <Link href="/empresas" className="text-ink transition hover:text-rose-gold">
+              Empresas
+            </Link>
+            <Link href="/loja" className="text-ink transition hover:text-rose-gold">
+              Loja
+            </Link>
+            <Link href="/#servicos" className="text-ink transition hover:text-rose-gold">
+              Serviços
+            </Link>
+            <Link href="/#contato" className="text-ink transition hover:text-rose-gold">
+              Contato
+            </Link>
+          </div>
         </div>
 
         <div className="space-y-3 text-sm text-ink-soft md:justify-self-end">
           <p>
-            <span className="font-medium text-ink">WhatsApp:</span>{" "}
+            <span className="font-medium text-ink">WhatsApp comercial:</span>{" "}
             <a
               href={whatsappLink()}
               target="_blank"
